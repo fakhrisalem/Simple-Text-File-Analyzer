@@ -1,0 +1,4 @@
+Hello, I am Mona Salem .
+I am a passionate software developer based in Egypt.
+I love learning Python and building fun projects.
+This project itself is a simple word counter built with Python.
